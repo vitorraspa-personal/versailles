@@ -32,3 +32,6 @@ desktop.ini
 # Segredos
 .env
 .claude/settings.local.json
+
+# Fotos de referência (Google etc.): terceiros, não versionar
+referencias/

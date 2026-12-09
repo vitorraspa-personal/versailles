@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Troque [seudominio] pelo domínio oficial antes de publicar
+Sitemap: https://www.[seudominio].com.br/sitemap.xml

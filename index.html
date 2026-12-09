@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ============================================================
+       SEO — revise os trechos entre [colchetes] antes de publicar.
+       Lista completa em docs/CONTEUDO-PROVISORIO.md
+       ============================================================ -->
+  <title>Padaria Versailles | Pães, bolos, doces e cafés em [Cidade]</title>
+  <meta name="description" content="Padaria Versailles: tradição que conquista gerações. Pães, bolos, tortas, doces, salgados e cafés em [Bairro], [Cidade]. Confira endereço, horários e como chegar.">
+  <link rel="canonical" href="https://www.[seudominio].com.br/">
+  <meta name="theme-color" content="#F5EEE3">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / redes sociais -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Padaria Versailles">
+  <meta property="og:title" content="Padaria Versailles | Tradição que conquista gerações">
+  <meta property="og:description" content="Pães, bolos, doces, salgados e cafés. Conheça a nossa história e venha nos visitar em [Cidade].">
+  <meta property="og:url" content="https://www.[seudominio].com.br/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=entropy&amp;fm=jpg&amp;q=75">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pão rústico de fermentação natural sobre tábua de madeira">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Desempenho: fontes locais e imagem principal com prioridade -->
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" imagesrcset="https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 480w, https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=720&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 720w, https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=960&amp;h=1200&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 960w, https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=1280&amp;h=1600&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 1280w" imagesizes="(min-width: 960px) 42vw, 88vw" fetchpriority="high">
+
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="assets/js/main.js" defer></script>
+
+  <!-- Dados estruturados (Schema.org). Preencha os campos entre [colchetes]
+       e inclua "openingHoursSpecification" quando os horários forem confirmados. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Padaria Versailles",
+    "description": "Padaria tradicional com pães, bolos, tortas, doces, salgados e cafés.",
+    "url": "https://www.[seudominio].com.br/",
+    "image": "https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=1200&amp;h=630&amp;fit=crop&amp;crop=entropy&amp;fm=jpg&amp;q=75",
+    "telephone": "+55 [DDD] [telefone]",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "[Rua, número]",
+      "addressLocality": "[Cidade]",
+      "addressRegion": "[UF]",
+      "postalCode": "[CEP]",
+      "addressCountry": "BR"
+    },
+    "servesCuisine": ["Padaria", "Confeitaria", "Café"],
+    "sameAs": []
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio" aria-label="Padaria Versailles — voltar ao início">
+        <span class="brand__kicker">Padaria</span>
+        <span class="brand__name">Versailles</span>
+      </a>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Menu principal" data-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#historia">Nossa história</a></li>
+          <li><a class="site-nav__link" href="#produtos">Produtos</a></li>
+          <li><a class="site-nav__link" href="#diferenciais">Diferenciais</a></li>
+          <li><a class="site-nav__link" href="#galeria">Galeria</a></li>
+          <li><a class="site-nav__link" href="#visite">Visite-nos</a></li>
+        </ul>
+        <a class="btn btn--primary site-nav__cta" href="#visite">Como chegar</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-nav-toggle>
+        <span class="nav-toggle__label">Menu</span>
+        <span class="nav-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow hero__eyebrow">Pães · Doces · Cafés</p>
+          <h1 class="hero__title" id="hero-titulo">Tradição que conquista <em>gerações.</em></h1>
+          <p class="hero__lead">Sabores, qualidade e momentos especiais fazem parte da nossa história.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#produtos">Conheça nossos produtos</a>
+            <a class="btn btn--ghost" href="#visite">
+              Como chegar
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+          <p class="hero__meta">
+            <span class="hero__meta-label">Endereço</span>
+            <span class="tbd" title="Conteúdo provisório">[Rua, número — Bairro, Cidade]</span>
+          </p>
+        </div>
+
+        <figure class="hero__media">
+          <div class="arch arch--framed hero__arch">
+            <img src="https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=720&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 480w, https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=720&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 720w, https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=960&amp;h=1200&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 960w, https://images.unsplash.com/photo-1767065888377-e5ffb4e39645?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=1280&amp;h=1600&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 1280w" sizes="(min-width: 960px) 42vw, 88vw" width="720" height="900" alt="Pão rústico de fermentação natural sobre tábua de madeira, envolto em pano de linho" fetchpriority="high" decoding="async" style="background-color:#735940">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== NOSSA HISTÓRIA ===================== -->
+    <section class="section historia" id="historia" aria-labelledby="historia-titulo">
+      <div class="container historia__grid">
+        <div class="historia__media" data-reveal>
+          <div class="arch historia__arch">
+            <img src="https://images.unsplash.com/photo-1617535444402-5ac8d5ad6ec1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=720&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1617535444402-5ac8d5ad6ec1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=480&amp;h=600&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 480w, https://images.unsplash.com/photo-1617535444402-5ac8d5ad6ec1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=720&amp;h=900&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 720w, https://images.unsplash.com/photo-1617535444402-5ac8d5ad6ec1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ1fA&amp;ixlib=rb-4.1.0&amp;w=960&amp;h=1200&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 960w" sizes="(min-width: 960px) 34vw, 82vw" width="720" height="900" alt="Mãos polvilhando farinha sobre a massa, sob luz quente" loading="lazy" decoding="async" style="background-color:#260c0c">
+          </div>
+          <div class="historia__detail">
+            <img src="https://images.unsplash.com/photo-1612884610549-ce221d92514a?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ2fA&amp;ixlib=rb-4.1.0&amp;w=480&amp;h=480&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1612884610549-ce221d92514a?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ2fA&amp;ixlib=rb-4.1.0&amp;w=320&amp;h=320&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 320w, https://images.unsplash.com/photo-1612884610549-ce221d92514a?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ2fA&amp;ixlib=rb-4.1.0&amp;w=480&amp;h=480&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 480w, https://images.unsplash.com/photo-1612884610549-ce221d92514a?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ2fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=640&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 640w" sizes="(min-width: 960px) 16vw, 40vw" width="480" height="480" alt="Mãos sovando massa de pão sobre bancada de madeira" loading="lazy" decoding="async" style="background-color:#c0c0c0">
+          </div>
+        </div>
+
+        <div class="historia__content">
+          <p class="eyebrow" data-reveal>Nossa história</p>
+          <h2 class="section-title" id="historia-titulo" data-reveal>Uma história construída com o <em>tempo</em> e com cada cliente.</h2>
+
+          <div class="placeholder-note" data-reveal>
+            <span class="placeholder-note__tag">Texto provisório</span>
+            Esta seção será reescrita com a história oficial da Padaria Versailles: fundação, família e trajetória.
+          </div>
+
+          <div class="prose" data-reveal>
+            <p>A Padaria Versailles faz parte da rotina de muitas famílias da região. Entre o primeiro café da manhã e o lanche do fim de tarde, ela se tornou um ponto de encontro, um endereço conhecido e um sabor que atravessa gerações.</p>
+            <p><span class="tbd" title="Conteúdo provisório">[Aqui entra o relato da fundação: quem fundou, quando e como a padaria começou.]</span></p>
+            <p><span class="tbd" title="Conteúdo provisório">[Aqui entram os marcos da trajetória: mudanças, ampliações e as receitas que se tornaram marca da casa.]</span></p>
+          </div>
+
+          <dl class="facts" data-reveal>
+            <div class="facts__item">
+              <dt>Fundação</dt>
+              <dd><span class="tbd" title="Conteúdo provisório">[ano]</span></dd>
+            </div>
+            <div class="facts__item">
+              <dt>Fundadores</dt>
+              <dd><span class="tbd" title="Conteúdo provisório">[nomes]</span></dd>
+            </div>
+            <div class="facts__item">
+              <dt>Bairro</dt>
+              <dd><span class="tbd" title="Conteúdo provisório">[bairro]</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FAIXA / CITAÇÃO ===================== -->
+    <section class="band" aria-label="Manifesto">
+      <img src="https://images.unsplash.com/photo-1732565649629-eb4932a1ec09?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=1280&amp;h=720&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1732565649629-eb4932a1ec09?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=800&amp;h=450&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 800w, https://images.unsplash.com/photo-1732565649629-eb4932a1ec09?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=1280&amp;h=720&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 1280w, https://images.unsplash.com/photo-1732565649629-eb4932a1ec09?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=1920&amp;h=1080&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 1920w" sizes="100vw" width="1280" height="720" alt="" class="band__img" loading="lazy" decoding="async" style="background-color:#262626">
+      <div class="container band__inner">
+        <p class="band__quote" data-reveal>
+          “Cada fornada carrega o cuidado de quem conhece o ofício e o carinho de quem gosta de receber bem.”
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUTOS ===================== -->
+    <section class="section produtos" id="produtos" aria-labelledby="produtos-titulo">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>Nossos produtos</p>
+            <h2 class="section-title" id="produtos-titulo" data-reveal>Do forno para a <em>sua mesa.</em></h2>
+          </div>
+          <p class="section-head__text" data-reveal>Uma seleção que acompanha o seu dia, do café da manhã ao fim de tarde. <span class="muted">Categorias ilustrativas: o catálogo oficial será apresentado em breve.</span></p>
+        </header>
+
+        <ul class="product-grid" role="list">
+          <li class="product-card" data-reveal>
+            <div class="product-card__media"><img src="https://images.unsplash.com/photo-1775201667588-dba5403ea1a1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ2fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1775201667588-dba5403ea1a1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ2fA&amp;ixlib=rb-4.1.0&amp;w=400&amp;h=500&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1775201667588-dba5403ea1a1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ2fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 640w, https://images.unsplash.com/photo-1775201667588-dba5403ea1a1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ2fA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=1125&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 900w" sizes="(min-width: 1024px) 30vw, (min-width: 720px) 46vw, 78vw" width="640" height="800" alt="Pães variados dispostos em cestos de vime" loading="lazy" decoding="async" style="background-color:#f3f3f3"></div>
+            <div class="product-card__body">
+              <span class="product-card__index" aria-hidden="true">01</span>
+              <h3 class="product-card__title">Pães e panificação</h3>
+              <p class="product-card__text">Casca crocante, miolo macio e o aroma de pão fresco para acompanhar todos os momentos.</p>
+            </div>
+          </li>
+          <li class="product-card" data-reveal>
+            <div class="product-card__media"><img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=400&amp;h=500&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1571115177098-24ec42ed204d?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 640w, https://images.unsplash.com/photo-1571115177098-24ec42ed204d?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=1125&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 900w" sizes="(min-width: 1024px) 30vw, (min-width: 720px) 46vw, 78vw" width="640" height="800" alt="Fatia de bolo em camadas com recheio cremoso" loading="lazy" decoding="async" style="background-color:#c0a68c"></div>
+            <div class="product-card__body">
+              <span class="product-card__index" aria-hidden="true">02</span>
+              <h3 class="product-card__title">Bolos e tortas</h3>
+              <p class="product-card__text">Para celebrar datas especiais ou simplesmente adoçar o café da tarde.</p>
+            </div>
+          </li>
+          <li class="product-card" data-reveal>
+            <div class="product-card__media"><img src="https://images.unsplash.com/photo-1583338917451-face2751d8d5?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1583338917451-face2751d8d5?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=400&amp;h=500&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1583338917451-face2751d8d5?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 640w, https://images.unsplash.com/photo-1583338917451-face2751d8d5?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=1125&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 900w" sizes="(min-width: 1024px) 30vw, (min-width: 720px) 46vw, 78vw" width="640" height="800" alt="Vitrine de confeitaria com tortas de frutas e doces finos" loading="lazy" decoding="async" style="background-color:#262626"></div>
+            <div class="product-card__body">
+              <span class="product-card__index" aria-hidden="true">03</span>
+              <h3 class="product-card__title">Doces e confeitaria</h3>
+              <p class="product-card__text">Clássicos da confeitaria, preparados com atenção a cada detalhe.</p>
+            </div>
+          </li>
+          <li class="product-card" data-reveal>
+            <div class="product-card__media"><img src="https://images.unsplash.com/photo-1650844010413-3f24dc1c182b?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1650844010413-3f24dc1c182b?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=400&amp;h=500&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1650844010413-3f24dc1c182b?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 640w, https://images.unsplash.com/photo-1650844010413-3f24dc1c182b?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ3fA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=1125&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 900w" sizes="(min-width: 1024px) 30vw, (min-width: 720px) 46vw, 78vw" width="640" height="800" alt="Quiche dourada fatiada servida à mesa" loading="lazy" decoding="async" style="background-color:#a68c8c"></div>
+            <div class="product-card__body">
+              <span class="product-card__index" aria-hidden="true">04</span>
+              <h3 class="product-card__title">Salgados e lanches</h3>
+              <p class="product-card__text">Opções salgadas para uma refeição rápida, sem abrir mão do sabor.</p>
+            </div>
+          </li>
+          <li class="product-card" data-reveal>
+            <div class="product-card__media"><img src="https://images.unsplash.com/photo-1502462041640-b3d7e50d0662?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ4fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1502462041640-b3d7e50d0662?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ4fA&amp;ixlib=rb-4.1.0&amp;w=400&amp;h=500&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1502462041640-b3d7e50d0662?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ4fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 640w, https://images.unsplash.com/photo-1502462041640-b3d7e50d0662?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ4fA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=1125&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 900w" sizes="(min-width: 1024px) 30vw, (min-width: 720px) 46vw, 78vw" width="640" height="800" alt="Xícara de café com desenho no leite sobre mesa de madeira" loading="lazy" decoding="async" style="background-color:#d9f3f3"></div>
+            <div class="product-card__body">
+              <span class="product-card__index" aria-hidden="true">05</span>
+              <h3 class="product-card__title">Cafés e bebidas</h3>
+              <p class="product-card__text">Um bom café, preparado com cuidado, para acompanhar cada pedido.</p>
+            </div>
+          </li>
+          <li class="product-card" data-reveal>
+            <div class="product-card__media"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=400&amp;h=500&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=640&amp;h=800&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 640w, https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=900&amp;h=1125&amp;fit=crop&amp;crop=entropy&amp;auto=format&amp;q=70 900w" sizes="(min-width: 1024px) 30vw, (min-width: 720px) 46vw, 78vw" width="640" height="800" alt="Croissants dourados polvilhados sobre fundo escuro" loading="lazy" decoding="async" style="background-color:#262626"></div>
+            <div class="product-card__body">
+              <span class="product-card__index" aria-hidden="true">06</span>
+              <h3 class="product-card__title">Produtos especiais</h3>
+              <p class="product-card__text">Sugestões da casa e itens de ocasião para tornar qualquer encontro mais especial.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="produtos__cta" data-reveal>
+          <a class="btn btn--primary" href="#visite">Venha conhecer de perto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DIFERENCIAIS ===================== -->
+    <section class="section diferenciais" id="diferenciais" aria-labelledby="diferenciais-titulo">
+      <div class="container diferenciais__grid">
+        <header class="diferenciais__head">
+          <p class="eyebrow eyebrow--light" data-reveal>Diferenciais</p>
+          <h2 class="section-title" id="diferenciais-titulo" data-reveal>O que faz da Versailles <em>a sua padaria.</em></h2>
+          <p class="diferenciais__lead" data-reveal>Mais do que produtos, uma maneira de fazer e de receber que se tornou parte do dia a dia de quem passa por aqui.</p>
+        </header>
+
+        <ol class="values" role="list">
+          <li class="values__item" data-reveal>
+            <span class="values__numeral" aria-hidden="true">I</span>
+            <div>
+              <h3 class="values__title">Tradição</h3>
+              <p class="values__text">Uma casa que faz parte da rotina e da memória de muitas famílias da região.</p>
+            </div>
+          </li>
+          <li class="values__item" data-reveal>
+            <span class="values__numeral" aria-hidden="true">II</span>
+            <div>
+              <h3 class="values__title">Qualidade</h3>
+              <p class="values__text">Cuidado em cada etapa, do preparo da massa ao momento de servir.</p>
+            </div>
+          </li>
+          <li class="values__item" data-reveal>
+            <span class="values__numeral" aria-hidden="true">III</span>
+            <div>
+              <h3 class="values__title">Variedade</h3>
+              <p class="values__text">Do pão de todos os dias aos doces das ocasiões especiais, há sempre uma boa escolha.</p>
+            </div>
+          </li>
+          <li class="values__item" data-reveal>
+            <span class="values__numeral" aria-hidden="true">IV</span>
+            <div>
+              <h3 class="values__title">Atendimento</h3>
+              <p class="values__text">Um atendimento próximo e atencioso, de quem gosta de receber bem.</p>
+            </div>
+          </li>
+          <li class="values__item" data-reveal>
+            <span class="values__numeral" aria-hidden="true">V</span>
+            <div>
+              <h3 class="values__title">Experiência</h3>
+              <p class="values__text">Um lugar acolhedor para começar o dia, fazer uma pausa ou encontrar quem você gosta.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== GALERIA ===================== -->
+    <section class="section galeria" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="container">
+        <header class="section-head">
+          <div>
+            <p class="eyebrow" data-reveal>Galeria</p>
+            <h2 class="section-title" id="galeria-titulo" data-reveal>Pequenos <em>rituais</em> do dia.</h2>
+          </div>
+          <p class="section-head__text muted" data-reveal>Imagens ilustrativas. Serão substituídas por fotografias oficiais da Padaria Versailles.</p>
+        </header>
+
+        <ul class="gallery" role="list" data-gallery>
+          <li class="gallery__item g--wide g--tall" data-reveal>
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1623334044303-241021148842?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=1800&amp;fit=max&amp;auto=format&amp;q=70" data-caption="Croissants recém-assados sobre papel manteiga — foto ilustrativa: Conor Brown / Unsplash" aria-label="Ampliar: Croissants recém-assados sobre papel manteiga">
+              <img src="https://images.unsplash.com/photo-1623334044303-241021148842?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1623334044303-241021148842?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=400&amp;fit=max&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1623334044303-241021148842?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=700&amp;fit=max&amp;auto=format&amp;q=70 700w, https://images.unsplash.com/photo-1623334044303-241021148842?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70 1000w, https://images.unsplash.com/photo-1623334044303-241021148842?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzQ5fA&amp;ixlib=rb-4.1.0&amp;w=1400&amp;fit=max&amp;auto=format&amp;q=70 1400w" sizes="(min-width: 1024px) 50vw, 100vw" width="1000" height="667" alt="Croissants recém-assados sobre papel manteiga" loading="lazy" decoding="async" style="background-color:#73260c">
+            </button>
+          </li>
+          <li class="gallery__item g--tall" data-reveal>
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1632692166489-fd6568dee2e1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=1800&amp;fit=max&amp;auto=format&amp;q=70" data-caption="Interior de padaria com prateleiras de madeira repletas de pães e doces — foto ilustrativa: mk. s / Unsplash" aria-label="Ampliar: Interior de padaria com prateleiras de madeira repletas de pães e doces">
+              <img src="https://images.unsplash.com/photo-1632692166489-fd6568dee2e1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1632692166489-fd6568dee2e1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=400&amp;fit=max&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1632692166489-fd6568dee2e1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=700&amp;fit=max&amp;auto=format&amp;q=70 700w, https://images.unsplash.com/photo-1632692166489-fd6568dee2e1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70 1000w, https://images.unsplash.com/photo-1632692166489-fd6568dee2e1?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=1400&amp;fit=max&amp;auto=format&amp;q=70 1400w" sizes="(min-width: 1024px) 25vw, 50vw" width="1000" height="1262" alt="Interior de padaria com prateleiras de madeira repletas de pães e doces" loading="lazy" decoding="async" style="background-color:#262626">
+            </button>
+          </li>
+          <li class="gallery__item " data-reveal>
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1567395401530-d99add784641?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=1800&amp;fit=max&amp;auto=format&amp;q=70" data-caption="Cesto de vime com pães variados e espigas de trigo — foto ilustrativa: Mae Mu / Unsplash" aria-label="Ampliar: Cesto de vime com pães variados e espigas de trigo">
+              <img src="https://images.unsplash.com/photo-1567395401530-d99add784641?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1567395401530-d99add784641?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=400&amp;fit=max&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1567395401530-d99add784641?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=700&amp;fit=max&amp;auto=format&amp;q=70 700w, https://images.unsplash.com/photo-1567395401530-d99add784641?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70 1000w, https://images.unsplash.com/photo-1567395401530-d99add784641?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=1400&amp;fit=max&amp;auto=format&amp;q=70 1400w" sizes="(min-width: 1024px) 25vw, 50vw" width="1000" height="1250" alt="Cesto de vime com pães variados e espigas de trigo" loading="lazy" decoding="async" style="background-color:#262626">
+            </button>
+          </li>
+          <li class="gallery__item " data-reveal>
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1530006261244-0ae043004358?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=1800&amp;fit=max&amp;auto=format&amp;q=70" data-caption="Pães doces de canela recém-saídos do forno — foto ilustrativa: Honey Fangs / Unsplash" aria-label="Ampliar: Pães doces de canela recém-saídos do forno">
+              <img src="https://images.unsplash.com/photo-1530006261244-0ae043004358?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1530006261244-0ae043004358?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=400&amp;fit=max&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1530006261244-0ae043004358?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=700&amp;fit=max&amp;auto=format&amp;q=70 700w, https://images.unsplash.com/photo-1530006261244-0ae043004358?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70 1000w, https://images.unsplash.com/photo-1530006261244-0ae043004358?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUyfA&amp;ixlib=rb-4.1.0&amp;w=1400&amp;fit=max&amp;auto=format&amp;q=70 1400w" sizes="(min-width: 1024px) 25vw, 50vw" width="1000" height="667" alt="Pães doces de canela recém-saídos do forno" loading="lazy" decoding="async" style="background-color:#260c0c">
+            </button>
+          </li>
+          <li class="gallery__item g--tall" data-reveal>
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1638202956270-8167b5c88ce6?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1800&amp;fit=max&amp;auto=format&amp;q=70" data-caption="Balcão de padaria com pães e doces expostos nas prateleiras — foto ilustrativa: Fabio Traina / Unsplash" aria-label="Ampliar: Balcão de padaria com pães e doces expostos nas prateleiras">
+              <img src="https://images.unsplash.com/photo-1638202956270-8167b5c88ce6?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1638202956270-8167b5c88ce6?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=400&amp;fit=max&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1638202956270-8167b5c88ce6?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=700&amp;fit=max&amp;auto=format&amp;q=70 700w, https://images.unsplash.com/photo-1638202956270-8167b5c88ce6?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70 1000w, https://images.unsplash.com/photo-1638202956270-8167b5c88ce6?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1400&amp;fit=max&amp;auto=format&amp;q=70 1400w" sizes="(min-width: 1024px) 25vw, 50vw" width="1000" height="1333" alt="Balcão de padaria com pães e doces expostos nas prateleiras" loading="lazy" decoding="async" style="background-color:#c0c0c0">
+            </button>
+          </li>
+          <li class="gallery__item g--wide" data-reveal>
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1588685594471-f3af4ee29ad8?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1800&amp;fit=max&amp;auto=format&amp;q=70" data-caption="Pão artesanal com manteiga e café com leite servidos à mesa — foto ilustrativa: Nadya Filatova / Unsplash" aria-label="Ampliar: Pão artesanal com manteiga e café com leite servidos à mesa">
+              <img src="https://images.unsplash.com/photo-1588685594471-f3af4ee29ad8?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1588685594471-f3af4ee29ad8?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=400&amp;fit=max&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1588685594471-f3af4ee29ad8?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=700&amp;fit=max&amp;auto=format&amp;q=70 700w, https://images.unsplash.com/photo-1588685594471-f3af4ee29ad8?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70 1000w, https://images.unsplash.com/photo-1588685594471-f3af4ee29ad8?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1400&amp;fit=max&amp;auto=format&amp;q=70 1400w" sizes="(min-width: 1024px) 50vw, 100vw" width="1000" height="497" alt="Pão artesanal com manteiga e café com leite servidos à mesa" loading="lazy" decoding="async" style="background-color:#d9c0c0">
+            </button>
+          </li>
+          <li class="gallery__item g--tall" data-reveal>
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1627308595181-fa2b6f5f04e9?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=1800&amp;fit=max&amp;auto=format&amp;q=70" data-caption="Pão de fermentação natural cortado ao meio, com miolo aerado — foto ilustrativa: Vicky Ng / Unsplash" aria-label="Ampliar: Pão de fermentação natural cortado ao meio, com miolo aerado">
+              <img src="https://images.unsplash.com/photo-1627308595181-fa2b6f5f04e9?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1627308595181-fa2b6f5f04e9?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=400&amp;fit=max&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1627308595181-fa2b6f5f04e9?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=700&amp;fit=max&amp;auto=format&amp;q=70 700w, https://images.unsplash.com/photo-1627308595181-fa2b6f5f04e9?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70 1000w, https://images.unsplash.com/photo-1627308595181-fa2b6f5f04e9?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUwfA&amp;ixlib=rb-4.1.0&amp;w=1400&amp;fit=max&amp;auto=format&amp;q=70 1400w" sizes="(min-width: 1024px) 25vw, 50vw" width="1000" height="1333" alt="Pão de fermentação natural cortado ao meio, com miolo aerado" loading="lazy" decoding="async" style="background-color:#8c7373">
+            </button>
+          </li>
+          <li class="gallery__item g--wide" data-reveal>
+            <button class="gallery__btn" type="button" data-full="https://images.unsplash.com/photo-1597528662465-55ece5734101?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1800&amp;fit=max&amp;auto=format&amp;q=70" data-caption="Croissants e pães de chocolate sobre tábua, ao lado de um rolo de massa — foto ilustrativa: tabitha turner / Unsplash" aria-label="Ampliar: Croissants e pães de chocolate sobre tábua, ao lado de um rolo de massa">
+              <img src="https://images.unsplash.com/photo-1597528662465-55ece5734101?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70" srcset="https://images.unsplash.com/photo-1597528662465-55ece5734101?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=400&amp;fit=max&amp;auto=format&amp;q=70 400w, https://images.unsplash.com/photo-1597528662465-55ece5734101?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=700&amp;fit=max&amp;auto=format&amp;q=70 700w, https://images.unsplash.com/photo-1597528662465-55ece5734101?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1000&amp;fit=max&amp;auto=format&amp;q=70 1000w, https://images.unsplash.com/photo-1597528662465-55ece5734101?ixid=M3wxMTU4MjIxfDB8MXxhbGx8fHx8fHx8fHwxNzk2ODQxNzUxfA&amp;ixlib=rb-4.1.0&amp;w=1400&amp;fit=max&amp;auto=format&amp;q=70 1400w" sizes="(min-width: 1024px) 50vw, 100vw" width="1000" height="750" alt="Croissants e pães de chocolate sobre tábua, ao lado de um rolo de massa" loading="lazy" decoding="async" style="background-color:#d9c0c0">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== LOCALIZAÇÃO E CONTATO ===================== -->
+    <section class="section visite" id="visite" aria-labelledby="visite-titulo">
+      <div class="container visite__grid">
+        <div class="visite__info">
+          <p class="eyebrow" data-reveal>Localização e contato</p>
+          <h2 class="section-title" id="visite-titulo" data-reveal>Venha nos <em>visitar.</em></h2>
+
+          <dl class="contact-list" data-reveal>
+            <div class="contact-list__item">
+              <dt>Endereço</dt>
+              <dd>
+                <address>
+                  <span class="tbd" title="Conteúdo provisório">[Rua, número]</span><br>
+                  <span class="tbd" title="Conteúdo provisório">[Bairro] — [Cidade] / [UF]</span><br>
+                  CEP <span class="tbd" title="Conteúdo provisório">[00000-000]</span>
+                </address>
+              </dd>
+            </div>
+            <div class="contact-list__item">
+              <dt>Telefone</dt>
+              <!-- Ao confirmar, troque por: <a href="tel:+55DDDNUMERO">(DDD) número</a> -->
+              <dd><span class="tbd" title="Conteúdo provisório">[(00) 0000-0000]</span></dd>
+            </div>
+            <div class="contact-list__item">
+              <dt>WhatsApp</dt>
+              <!-- Ao confirmar, troque por: <a href="https://wa.me/55DDDNUMERO">(DDD) número</a> -->
+              <dd><span class="tbd" title="Conteúdo provisório">[(00) 00000-0000]</span></dd>
+            </div>
+          </dl>
+
+          <div class="hours" data-reveal>
+            <h3 class="hours__title">Horário de funcionamento</h3>
+            <table class="hours__table">
+              <caption class="visually-hidden">Horário de funcionamento da Padaria Versailles</caption>
+              <tbody>
+                <tr><th scope="row">Segunda a sexta</th><td><span class="tbd" title="Conteúdo provisório">[00h às 00h]</span></td></tr>
+                <tr><th scope="row">Sábado</th><td><span class="tbd" title="Conteúdo provisório">[00h às 00h]</span></td></tr>
+                <tr><th scope="row">Domingo</th><td><span class="tbd" title="Conteúdo provisório">[00h às 00h]</span></td></tr>
+                <tr><th scope="row">Feriados</th><td><span class="tbd" title="Conteúdo provisório">[a confirmar]</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="visite__actions" data-reveal>
+            <!-- Troque o destino pelo endereço completo ou pelo link do perfil no Google Business Profile -->
+            <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&amp;query=Padaria%20Versailles" target="_blank" rel="noopener">
+              Abrir rota no Google Maps
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="visite__map" data-reveal>
+          <!-- Mapa carregado só sob demanda (desempenho e privacidade).
+               Troque data-src pela URL de incorporação do Google Maps com o endereço oficial. -->
+          <div class="map-facade" data-map data-src="https://www.google.com/maps?q=Padaria%20Versailles&amp;output=embed">
+            <div class="map-facade__inner">
+              <svg class="map-facade__pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <p class="map-facade__title">Padaria Versailles</p>
+              <p class="map-facade__text"><span class="tbd" title="Conteúdo provisório">[Endereço completo]</span></p>
+              <button class="btn btn--ghost" type="button" data-map-load>Carregar mapa</button>
+              <p class="map-facade__note">Ao carregar, o mapa é exibido pelo Google Maps.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="brand brand--light" href="#inicio" aria-label="Padaria Versailles — voltar ao início">
+            <span class="brand__kicker">Padaria</span>
+            <span class="brand__name">Versailles</span>
+          </a>
+          <p class="site-footer__about">Tradição que conquista gerações. Pães, bolos, doces, salgados e cafés feitos para fazer parte do seu dia.</p>
+        </div>
+
+        <nav class="site-footer__col" aria-label="Navegação do rodapé">
+          <h2 class="site-footer__heading">Navegação</h2>
+          <ul role="list">
+            <li><a href="#historia">Nossa história</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#visite">Visite-nos</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Contato</h2>
+          <ul role="list">
+            <li><span class="tbd" title="Conteúdo provisório">[Rua, número — Bairro]</span></li>
+            <li><span class="tbd" title="Conteúdo provisório">[Cidade / UF]</span></li>
+            <li>Tel. <span class="tbd" title="Conteúdo provisório">[(00) 0000-0000]</span></li>
+            <li>WhatsApp <span class="tbd" title="Conteúdo provisório">[(00) 00000-0000]</span></li>
+          </ul>
+        </div>
+
+        <div class="site-footer__col">
+          <h2 class="site-footer__heading">Horários</h2>
+          <ul role="list">
+            <li>Seg. a sex. <span class="tbd" title="Conteúdo provisório">[00h às 00h]</span></li>
+            <li>Sábado <span class="tbd" title="Conteúdo provisório">[00h às 00h]</span></li>
+            <li>Domingo <span class="tbd" title="Conteúdo provisório">[00h às 00h]</span></li>
+          </ul>
+          <h2 class="site-footer__heading site-footer__heading--spaced">Redes sociais</h2>
+          <ul role="list">
+            <!-- Ao confirmar, troque por links reais: <a href="https://instagram.com/perfil" rel="noopener" target="_blank">Instagram</a> -->
+            <li>Instagram <span class="tbd" title="Conteúdo provisório">[@perfil]</span></li>
+            <li>Facebook <span class="tbd" title="Conteúdo provisório">[/pagina]</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-year>2026</span> Padaria Versailles. Todos os direitos reservados.</p>
+        <details class="credits">
+          <summary>Imagens ilustrativas — créditos</summary>
+          <p>As fotografias desta página são ilustrativas e não retratam a Padaria Versailles. Fotos do <a href="https://unsplash.com/?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Unsplash</a>:</p>
+          <ul role="list">
+            <li><a href="https://unsplash.com/@diegoarenasderodrigo?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Diego Arenas de Rodrigo</a></li>
+            <li><a href="https://unsplash.com/@yana_bjorn?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Yana</a></li>
+            <li><a href="https://unsplash.com/@jeremyyappy?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Jeremy Yap</a></li>
+            <li><a href="https://unsplash.com/@maite_paternain?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Maite Paternain</a></li>
+            <li><a href="https://unsplash.com/@nekoburro?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Ines Iachelini</a></li>
+            <li><a href="https://unsplash.com/@thony_espi?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Anthony Espinosa</a></li>
+            <li><a href="https://unsplash.com/@ulysse_pcl?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Ulysse Pointcheval</a></li>
+            <li><a href="https://unsplash.com/@taylorwalling?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Taylor Walling</a></li>
+            <li><a href="https://unsplash.com/@jonasjacobsson?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Jonas Jacobsson</a></li>
+            <li><a href="https://unsplash.com/@picoftasty?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Mae Mu</a></li>
+            <li><a href="https://unsplash.com/@commonboxturtle?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Conor Brown</a></li>
+            <li><a href="https://unsplash.com/@mk__s?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">mk. s</a></li>
+            <li><a href="https://unsplash.com/@honeyfangs?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Honey Fangs</a></li>
+            <li><a href="https://unsplash.com/@fabiotraina?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Fabio Traina</a></li>
+            <li><a href="https://unsplash.com/@dabyki?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Nadya Filatova</a></li>
+            <li><a href="https://unsplash.com/@vickyng?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">Vicky Ng</a></li>
+            <li><a href="https://unsplash.com/@tabithaturnervisuals?utm_source=padaria_versailles&amp;utm_medium=referral" rel="noopener" target="_blank">tabitha turner</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp: troque o número em href (formato 55 + DDD + número) -->
+  <a class="whatsapp-float" href="https://wa.me/5500000000000?text=Ol%C3%A1%2C%20Padaria%20Versailles!" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp (número a confirmar)">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.4 28.6l6.4-1.7A12.7 12.7 0 1 0 16 3.2Zm0 23.2a10.5 10.5 0 0 1-5.4-1.5l-.4-.2-3.8 1 1-3.7-.2-.4A10.5 10.5 0 1 1 16 26.4Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.9.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.7-.4Z"/></svg>
+  </a>
+
+  <!-- Visualizador da galeria -->
+  <dialog class="lightbox" aria-label="Visualizador de imagens" data-lightbox>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" src="data:," alt="" data-lightbox-img>
+      <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__btn--close" type="button" aria-label="Fechar" data-lightbox-close>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__btn--prev" type="button" aria-label="Imagem anterior" data-lightbox-prev>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__btn--next" type="button" aria-label="Próxima imagem" data-lightbox-next>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </dialog>
+</body>
+</html>

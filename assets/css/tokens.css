@@ -1,0 +1,76 @@
+/* ==========================================================================
+   Padaria Versailles — Tokens de design
+   Cores, tipografia, espaçamentos e movimento. Altere aqui para ajustar
+   a identidade visual de todo o site.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Paleta */
+  --c-paper: #fbf7f0;      /* off-white */
+  --c-cream: #f5eee3;      /* creme — fundo principal */
+  --c-sand: #ebe0cd;       /* bege */
+  --c-line: #dccdb5;       /* filetes */
+  --c-ink: #2a1d15;        /* marrom profundo — texto e seções escuras */
+  --c-ink-2: #4e3b2e;      /* marrom — texto corrido */
+  --c-muted: #77624f;      /* texto secundário */
+  --c-wine: #7a2e2e;       /* vinho — destaques */
+  --c-gold: #b08d57;       /* dourado discreto — elementos decorativos */
+  --c-gold-light: #d4b886; /* dourado sobre fundo escuro */
+  --c-on-dark: #f3eadb;
+  --c-on-dark-muted: #c9b9a1;
+
+  /* Tipografia */
+  --f-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --f-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: clamp(1.05rem, 1rem + 0.25vw, 1.2rem);
+  --fs-lg: clamp(1.35rem, 1.2rem + 0.6vw, 1.75rem);
+  --fs-xl: clamp(2.25rem, 1.6rem + 2.8vw, 3.9rem);
+  --fs-hero: clamp(3rem, 1.9rem + 4.8vw, 6.25rem);
+
+  /* Espaçamentos */
+  --space-section: clamp(5rem, 3rem + 8vw, 10rem);
+  --gutter: clamp(1.25rem, 0.75rem + 2.5vw, 3rem);
+  --container: 1240px;
+  --header-h: 76px;
+
+  /* Formas e sombras */
+  --radius: 4px;
+  --shadow-soft: 0 24px 60px -28px rgba(42, 29, 21, 0.35);
+
+  /* Movimento */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 0.8s;
+}
