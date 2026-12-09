@@ -1,0 +1,34 @@
+# Objetos compilados / RPO
+*.O
+*.o
+*.rpo
+*.ppo
+*.erx
+
+# Configuração local do TDS / VS Code (servidores, credenciais)
+.vscode/servers.json
+.vscode/launch.json
+.vscode/settings.json
+.tds/
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+*~
+
+# Python (testes TIR)
+__pycache__/
+*.pyc
+.venv/
+venv/
+config.json
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Segredos
+.env
+.claude/settings.local.json
